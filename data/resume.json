@@ -273,7 +273,7 @@
       "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/DiegoScalioni/55E7133F0556AD20?sharingId=34F65949C4A7DA31"
     },
     {
-      "name": "Fabric Data Engineer Associate", "code": "DP-700", "issuer": "Microsoft", "group": "associate", "issued": "2025-03", "expires": "2027-03", "badge": "assets/badges/dp-700.png", "skills": ["Microsoft Fabric", "PySpark", "SQL", "KQL", "ETL"],
+      "name": "Fabric Data Engineer Associate", "code": "DP-700", "issuer": "Microsoft", "group": "associate", "issued": "2025-03", "expires": "2028-03", "badge": "assets/badges/dp-700.png", "skills": ["Microsoft Fabric", "PySpark", "SQL", "KQL", "ETL"],
       "about": { "en": "Validates ingesting, transforming, securing and operating data engineering solutions in Microsoft Fabric, with Spark, SQL and KQL.", "pt": "Valida a ingestão, a transformação, a segurança e a operação de soluções de engenharia de dados no Microsoft Fabric, com Spark, SQL e KQL." },
       "domains": [
         { "name": { "en": "Implement and manage an analytics solution", "pt": "Implementar e gerenciar uma solução de análise" }, "weight": "30–35%" },
@@ -284,7 +284,7 @@
       "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700"
     },
     {
-      "name": "Fabric Analytics Engineer Associate", "code": "DP-600", "issuer": "Microsoft", "group": "associate", "issued": "2024-03", "expires": "2027-03", "badge": "assets/badges/dp-600.png", "skills": ["Microsoft Fabric", "Microsoft Power BI", "DAX", "SQL", "PySpark", "Data Modeling"],
+      "name": "Fabric Analytics Engineer Associate", "code": "DP-600", "issuer": "Microsoft", "group": "associate", "issued": "2024-03", "expires": "2028-03", "badge": "assets/badges/dp-600.png", "skills": ["Microsoft Fabric", "Microsoft Power BI", "DAX", "SQL", "PySpark", "Data Modeling"],
       "about": { "en": "Validates designing, building and deploying enterprise-scale analytics in Microsoft Fabric: lakehouses, warehouses, semantic models and Direct Lake.", "pt": "Valida o design, a criação e a implantação de soluções de análise em escala corporativa no Microsoft Fabric: lakehouses, warehouses, modelos semânticos e Direct Lake." },
       "domains": [
         { "name": { "en": "Plan, implement and manage an analytics solution", "pt": "Planejar, implementar e gerenciar uma solução de análise" }, "weight": "10–15%" },
