@@ -257,6 +257,22 @@
     },
 
     {
+      "name": "GitHub Copilot", "code": "GH-300", "issuer": "GitHub", "group": "associate", "issued": "2026-11", "expires": "2028-11", "badge": "assets/badges/gh-300.svg", "skills": [],
+      "about": { "en": "Validates using GitHub Copilot to improve software development productivity, quality and security: responsible AI use, prompt engineering, Copilot features across plans, and privacy safeguards.", "pt": "Valida o uso do GitHub Copilot para melhorar a produtividade, a qualidade e a segurança no desenvolvimento de software: uso responsável de IA, engenharia de prompts, recursos do Copilot nos diferentes planos e salvaguardas de privacidade." },
+      "domains": [
+        { "name": { "en": "Use GitHub Copilot responsibly", "pt": "Usar o GitHub Copilot de forma responsável" }, "weight": "15–20%" },
+        { "name": { "en": "Use GitHub Copilot features", "pt": "Usar os recursos do GitHub Copilot" }, "weight": "25–30%" },
+        { "name": { "en": "Understand GitHub Copilot data and architecture", "pt": "Entender os dados e a arquitetura do GitHub Copilot" }, "weight": "10–15%" },
+        { "name": { "en": "Apply prompt engineering and context crafting", "pt": "Aplicar engenharia de prompts e construção de contexto" }, "weight": "10–15%" },
+        { "name": { "en": "Improve developer productivity with GitHub Copilot", "pt": "Melhorar a produtividade de desenvolvimento com o GitHub Copilot" }, "weight": "10–15%" },
+        { "name": { "en": "Configure privacy, content exclusions and safeguards", "pt": "Configurar privacidade, exclusões de conteúdo e salvaguardas" }, "weight": "10–15%" }
+      ],
+      "validity": { "en": "2 years, renewed on Microsoft Learn in the six months before it expires", "pt": "2 anos, renovada no Microsoft Learn nos seis meses antes do vencimento" },
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
+      "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-300",
+      "credentialUrl": "https://learn.microsoft.com/api/credentials/share/en-us/DiegoScalioni/55E7133F0556AD20?sharingId=34F65949C4A7DA31"
+    },
+    {
       "name": "Fabric Data Engineer Associate", "code": "DP-700", "issuer": "Microsoft", "group": "associate", "issued": "2025-03", "expires": "2027-03", "badge": "assets/badges/dp-700.png", "skills": ["Microsoft Fabric", "PySpark", "SQL", "KQL", "ETL"],
       "about": { "en": "Validates ingesting, transforming, securing and operating data engineering solutions in Microsoft Fabric, with Spark, SQL and KQL.", "pt": "Valida a ingestão, a transformação, a segurança e a operação de soluções de engenharia de dados no Microsoft Fabric, com Spark, SQL e KQL." },
       "domains": [
