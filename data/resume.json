@@ -71,7 +71,7 @@
     "links": [
       { "label": "LinkedIn", "icon": "linkedin", "display": "linkedin.com/in/diego-scalioni", "url": "https://www.linkedin.com/in/diego-scalioni/" },
       { "label": "GitHub", "icon": "github", "display": "github.com/diego-dsanalytics", "url": "https://github.com/diego-dsanalytics" },
-      { "label": "Microsoft Learn", "icon": "microsoft", "display": "learn.microsoft.com/en-us/users/diegochagas-6867", "url": "https://learn.microsoft.com/en-us/users/diegochagas-6867/" },
+      { "label": "Microsoft Learn", "icon": "microsoft", "display": "learn.microsoft.com/en-us/users/diegoscalioni", "url": "https://learn.microsoft.com/en-us/users/diegoscalioni/" },
       { "label": { "en": "Email", "pt": "E-mail" }, "icon": "mail", "display": "diegoscalionitp@gmail.com", "url": "mailto:diegoscalionitp@gmail.com" }
     ]
   },
