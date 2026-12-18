@@ -249,7 +249,7 @@
     { "id": "fundamentals", "name": "Fundamentals", "style": "badges", "print": true, "validity": { "en": "Does not expire", "pt": "Não expira" } },
     { "id": "applied", "name": { "en": "Microsoft Applied Skills", "pt": "Habilidades Aplicadas da Microsoft" }, "style": "list", "print": true, "validity": { "en": "Does not expire", "pt": "Não expira" } },
     { "id": "professional", "name": { "en": "Other professional certifications", "pt": "Outras certificações profissionais" }, "style": "list", "print": true, "drawer": false },
-    { "id": "training", "name": { "en": "Courses and achievements", "pt": "Cursos e conquistas" }, "style": "list", "collapsed": true, "print": false, "drawer": false }
+    { "id": "training", "name": { "en": "Courses and achievements", "pt": "Cursos e conquistas" }, "style": "list", "collapsed": true, "print": true, "drawer": false }
   ],
 
   "certifications": [

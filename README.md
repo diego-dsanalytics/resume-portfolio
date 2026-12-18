@@ -75,7 +75,7 @@ All content is in [`data/resume.json`](data/resume.json). You shouldn't need to 
 
 `data/world.json` holds the map outlines, reduced from [Natural Earth](https://www.naturalearthdata.com/) (public domain): the 1:110m countries. The page loads it only when the globe is about to be seen, and without it the globe still shows the place markers.
 
-**To add a certification badge**, put the image in [`assets/badges/`](assets/badges/) and set its `badge` path. `certificationGroups` controls the layout (`badges` or `list`), whether a group starts `collapsed`, whether it appears in `print`, whether its certifications open a drawer (`"drawer": false` turns it off), and the default `validity` text shown in the drawer.
+**To add a certification badge**, put the image in [`assets/badges/`](assets/badges/) and set its `badge` path. `certificationGroups` controls the layout (`badges` or `list`), whether a group starts `collapsed`, whether it appears in `print` (a `collapsed` group prints open), whether its certifications open a drawer (`"drawer": false` turns it off), and the default `validity` text shown in the drawer.
 
 **Certification details** are all optional, and the drawer leaves out whatever is missing:
 

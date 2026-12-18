@@ -479,10 +479,10 @@ h1 { font-size: clamp(2.3rem, 5vw, 3.25rem); }
   .langs dd { font-size: 8.5pt; }
 
   .section { padding-block: 10pt 0; break-inside: auto; }
-  .section__head { margin-bottom: 4pt; }
+  .section__head, .cert-group > h3, .cert-group > summary { margin-bottom: 4pt; break-after: avoid; }
   h2 { font-size: 12.5pt; padding-bottom: 2pt; border-bottom: 1px solid var(--border-strong); }
   .facts__title { border: 0; padding: 0; }
-  .company { grid-template-columns: 110pt 1fr; gap: 0 10pt; padding-block: 5pt; border: 0 !important; break-inside: avoid; }
+  .company { grid-template-columns: 130pt 1fr; gap: 0 10pt; padding-block: 3pt; border: 0 !important; break-inside: avoid; }
   .company__head h3 { font-size: 10pt; }
   .company__head .muted { font-size: 8pt; }
   .company__roles { gap: 3pt; }
@@ -507,10 +507,13 @@ h1 { font-size: clamp(2.3rem, 5vw, 3.25rem); }
   .badge-card__code::after { content: "  "; }
   .badge-card__name { display: inline; font-size: 9pt; font-weight: 400; }
   .badge-card__date { display: none; }
-  .tag, .badge-card__code .tag { margin: 0 3pt 0 5pt; font-size: 7pt; border: 0; padding: 0; }
-  .cert-rows { grid-template-columns: 1fr 1fr; gap: 0 12pt; }
+  .badge-card__code .tag, .cert-row__name .tag { display: none; }   /* "Retired by" only matters on screen */
+  .cert-rows { grid-template-columns: 1fr; }
   .cert-row { padding: 0; border: 0; font-size: 9pt; }
   .cert-row__meta { display: none; }
+  /* The collapsed group prints open (see beforeprint in app.js), with its summary as a heading. */
+  .cert-group > summary { margin-bottom: 2pt; font-size: 9pt; font-weight: 600; list-style: none; }
+  details.cert-group .cert-rows { grid-template-columns: 1fr 1fr; gap: 0 12pt; }   /* the long course list */  .cert-group > summary::-webkit-details-marker { display: none; }
 
   .toolkit-groups { grid-template-columns: 1fr; gap: 2pt; }
   .toolkit { display: flex; gap: 6pt; align-items: baseline; }

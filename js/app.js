@@ -125,6 +125,16 @@
       redrawGlobes();
     });
     $("#print-btn").addEventListener("click", () => window.print());
+    // A closed <details> prints closed, so printed groups open for the print and close again after.
+    let closedForPrint = [];
+    window.addEventListener("beforeprint", () => {
+      closedForPrint = $$("#cert-list details:not([open]):not(.no-print)");
+      closedForPrint.forEach(d => { d.open = true; });
+    });
+    window.addEventListener("afterprint", () => {
+      closedForPrint.forEach(d => { d.open = false; });
+      closedForPrint = [];
+    });
     $$("[data-lang]").forEach(b => b.addEventListener("click", () => setLanguage(b.dataset.lang)));
     const select = $("#skill-filter");
     select.addEventListener("change", () => setSkill(select.value));
