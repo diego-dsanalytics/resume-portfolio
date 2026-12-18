@@ -91,6 +91,14 @@ All content is in [`data/resume.json`](data/resume.json). You shouldn't need to 
 
 Only list `domains` for certifications you keep current (Associate certifications renew yearly). A Fundamentals exam can change a lot after you pass it, so its current skills may not be the ones you were tested on.
 
+**To update certification dates after a renewal**, run the sync script with your Microsoft Learn transcript share link (Profile > Transcript > Share link):
+
+```sh
+python tools/sync_certifications.py https://learn.microsoft.com/en-us/users/<you>/transcript/<share-id>
+```
+
+It reads the transcript and updates the `issued` and `expires` months of the Microsoft and GitHub certifications and Applied Skills it can match by name. It never adds or removes a certification. It lists what it could not match, such as the Microsoft Certified Trainer membership, which isn't on the transcript, and new certifications that aren't on the resume yet. Add `--dry-run` to see the changes without writing them, then review them with `git diff`. It needs only Python's standard library.
+
 ## Publish on GitHub Pages
 
 1. Create a GitHub repository and push this folder to its `main` branch.
