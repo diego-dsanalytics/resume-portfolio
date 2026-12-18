@@ -239,25 +239,20 @@
   }
 
   /* ---------- Places ---------- */
-  // The place filter holds a continent id ("europe"), a country code ("BR") or a region
-  // code ("BR-MG"). The globe also previews single places by their id ("tres-pontas").
+  // The place filter holds a continent id ("europe") or a country code ("BR").
+  // The globe also previews single places by their id ("tres-pontas").
   const placeById = id => state.data.places.find(p => p.id === id);
   const continentById = id => state.data.continents.find(c => c.id === id);
   const continentOf = code => state.data.continents.find(c => c.countries.includes(code)) || {};
-  const regionCode = place => (place.region ? place.region.code : "");
   const placeLevel = selection => (continentById(selection) ? "continent"
-    : placeById(selection) ? "place"
-    : state.data.places.some(p => p.country === selection) ? "country" : "region");
+    : placeById(selection) ? "place" : "country");
   const placesIn = selection => state.data.places.filter(p => p.id === selection || p.country === selection
-    || regionCode(p) === selection || continentOf(p.country).id === selection);
+    || continentOf(p.country).id === selection);
   const inPlace = (id, selection) => placesIn(selection).some(p => p.id === id);
   const countryName = code => {
     try { return new Intl.DisplayNames([LOCALES[state.lang]], { type: "region" }).of(code); } catch { return code; }
   };
-  const placeLabel = selection => {
-    const region = state.data.places.map(p => p.region).find(r => r && r.code === selection);
-    return (continentById(selection) || region || { name: countryName(selection) }).name;
-  };
+  const placeLabel = selection => (continentById(selection) || { name: countryName(selection) }).name;
   const placeCounts = selection => ({
     roles: state.roles.filter(r => inPlace(r.place, selection)).length,
     events: state.data.work.reduce((n, w) => n + (w.places || []).filter(id => inPlace(id, selection)).length, 0)
@@ -276,16 +271,14 @@
         onclick: () => setPlace(state.place === id ? "" : id)
       }, el("span", {}, label), counts && el("span", { class: "place-btn__count" }, counts));
     };
-    // Continent, then country, then state: each level in alphabetical order.
+    // Continent, then country: each level in alphabetical order.
     const sorted = nodes => nodes.sort((a, b) => a.label.localeCompare(b.label, LOCALES[state.lang]));
-    const regions = code => [...new Map(places.filter(p => p.country === code && p.region)
-      .map(p => [p.region.code, { id: p.region.code, label: p.region.name }])).values()];
     const tree = sorted(state.data.continents.map(c => ({
       id: c.id, label: c.name,
       children: sorted(c.countries.filter(code => places.some(p => p.country === code))
-        .map(code => ({ id: code, label: countryName(code), children: sorted(regions(code)) })))
+        .map(code => ({ id: code, label: countryName(code) })))
     })));
-    const levels = ["continent", "country", "region"];
+    const levels = ["continent", "country"];
     const branch = (nodes, depth) => (nodes && nodes.length
       ? el("ul", { class: `place-tree place-tree--${levels[depth]}` }, nodes.map(n =>
         el("li", {}, button(n.id, n.label, `place-btn--${levels[depth]}`), branch(n.children, depth + 1))))
@@ -349,10 +342,9 @@
       .then(raw => {
         const shapes = group => Object.fromEntries(Object.entries(group || {}).map(
           ([id, rings]) => [id, { rings, vectors: rings.map(toVectors) }]));
-        state.geo = { countries: shapes(raw.countries), regions: shapes(raw.regions) };
+        state.geo = { countries: shapes(raw.countries) };
         for (const p of state.data.places) {
           if (!state.geo.countries[p.country]) console.warn(`[resume] Place "${p.id}" has a country with no outline: "${p.country}".`);
-          if (p.region && !state.geo.regions[p.region.code]) console.warn(`[resume] Place "${p.id}" has a region with no outline: "${p.region.code}".`);
         }
         redrawGlobes();
       })
@@ -379,7 +371,7 @@
     let onScreen = !interactive;
     let scratch = new Float32Array(1024);
 
-    const ZOOM = { continent: 1.4, country: 1.6, region: 3.5, place: 4 };
+    const ZOOM = { continent: 1.4, country: 1.6, place: 4 };
     const target = (id, zoom) => {
       const inside = id ? placesIn(id) : [];
       if (!inside.length) return { ...HOME };
@@ -441,9 +433,7 @@
       const cam = camera();
       const radius = size / 2 - 1;
       const hot = focus || selection;
-      const hotPlace = placeById(hot);
       const hotCountries = new Set((hot ? placesIn(hot) : []).map(p => p.country));
-      const hotRegion = hotPlace ? regionCode(hotPlace) : hot;
       const visited = new Set(state.data.places.map(p => p.country));
       const { geo } = state;
 
@@ -478,10 +468,7 @@
         ctx.lineWidth = 0.6;
         paint(ids.filter(id => !visited.has(id)).map(id => geo.countries[id]), color("--globe-land"));
         paint(ids.filter(id => visited.has(id)).map(id => geo.countries[id]), color("--globe-visited"));
-        // With a region to show, the country around it is only tinted.
-        const region = hotRegion && geo.regions[hotRegion];
-        paint(ids.filter(id => hotCountries.has(id)).map(id => geo.countries[id]), color("--globe-active"), region ? 0.35 : 1);
-        if (region) paint([region], color("--globe-active"));
+        paint(ids.filter(id => hotCountries.has(id)).map(id => geo.countries[id]), color("--globe-active"));
       }
 
       for (const { place, x, y } of markers(cam)) {
@@ -538,7 +525,7 @@
         const x = e.clientX - box.left, y = e.clientY - box.top;
         const cam = camera();
         const near = markers(cam)
-          .map(m => ({ id: regionCode(m.place) || m.place.country, d: Math.hypot(m.x - x, m.y - y) }))
+          .map(m => ({ id: m.place.country, d: Math.hypot(m.x - x, m.y - y) }))
           .filter(m => m.d < 14).sort((a, b) => a.d - b.d)[0];
         if (near) { onPick(near.id); return; }
         // Back from the screen to a longitude and latitude, then to the country under it.
@@ -832,8 +819,7 @@
 
   // Like a skill button: leave the drawer and go to the globe with the place selected.
   function showOnGlobe(placeId) {
-    const place = placeById(placeId);
-    const id = regionCode(place) || place.country;
+    const id = placeById(placeId).country;
     state.lastTrigger = null;   // focus goes to the place button, not back to the role
     setPlace(id);
     closeDrawer();

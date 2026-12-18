@@ -92,11 +92,11 @@
   "places": [
     { "id": "lisbon", "name": { "en": "Lisbon", "pt": "Lisboa" }, "country": "PT", "lat": 38.72, "lon": -9.14 },
     { "id": "porto", "name": "Porto", "country": "PT", "lat": 41.15, "lon": -8.61 },
-    { "id": "new-york", "name": { "en": "New York", "pt": "Nova York" }, "country": "US", "region": { "code": "US-NY", "name": { "en": "New York", "pt": "Nova York" } }, "lat": 40.71, "lon": -74.01 },
-    { "id": "sao-jose-dos-campos", "name": "São José dos Campos", "country": "BR", "region": { "code": "BR-SP", "name": "São Paulo" }, "lat": -23.18, "lon": -45.89 },
-    { "id": "belo-horizonte", "name": "Belo Horizonte", "country": "BR", "region": { "code": "BR-MG", "name": "Minas Gerais" }, "lat": -19.92, "lon": -43.94 },
-    { "id": "tres-pontas", "name": "Três Pontas", "country": "BR", "region": { "code": "BR-MG", "name": "Minas Gerais" }, "lat": -21.37, "lon": -45.51 },
-    { "id": "ouro-preto", "name": "Ouro Preto", "country": "BR", "region": { "code": "BR-MG", "name": "Minas Gerais" }, "lat": -20.39, "lon": -43.50 },
+    { "id": "new-york", "name": { "en": "New York", "pt": "Nova York" }, "country": "US", "lat": 40.71, "lon": -74.01 },
+    { "id": "sao-jose-dos-campos", "name": "São José dos Campos", "country": "BR", "lat": -23.18, "lon": -45.89 },
+    { "id": "belo-horizonte", "name": "Belo Horizonte", "country": "BR", "lat": -19.92, "lon": -43.94 },
+    { "id": "tres-pontas", "name": "Três Pontas", "country": "BR", "lat": -21.37, "lon": -45.51 },
+    { "id": "ouro-preto", "name": "Ouro Preto", "country": "BR", "lat": -20.39, "lon": -43.50 },
     { "id": "barcelona", "name": "Barcelona", "country": "ES", "lat": 41.39, "lon": 2.17 },
     { "id": "vienna", "name": { "en": "Vienna", "pt": "Viena" }, "country": "AT", "lat": 48.21, "lon": 16.37 },
     { "id": "stockholm", "name": { "en": "Stockholm", "pt": "Estocolmo" }, "country": "SE", "lat": 59.33, "lon": 18.07 }

@@ -8,7 +8,7 @@ It's a static site with no build step and no dependencies, apart from Google Fon
 
 - **Career timeline:** one row per company, newest first, and one bar per role, coloured by career phase. On a phone it becomes a list. The total years of experience above it is calculated from the dates, so it stays current on its own.
 - **Skill filter:** pick a skill from the dropdown to highlight the matching roles, work and certifications and dim the rest.
-- **Globe and place filter:** a globe under the timeline highlights the countries of the roles and events, and the state where a place has one. Drag it to turn it, or pick a continent, country or state in the list beside it (or a country or marker on the globe), to dim the roles and events from elsewhere. The list is alphabetical at each level. A role's drawer shows a small locator globe and a "Show on globe" button.
+- **Globe and place filter:** a globe under the timeline highlights the countries of the roles and events. Drag it to turn it, or pick a continent or country in the list beside it (or a country or marker on the globe), to dim the roles and events from elsewhere. The list is alphabetical at each level. A role's drawer shows a small locator globe and a "Show on globe" button.
 - **Details drawer:** opens for any role or certification (except the "Other professional certifications" and "Courses and achievements" groups), with a link you can share, such as `#role-dataside-tech-lead` or `#cert-dp-600`. A certification's drawer shows what it validates, its dates and renewal rule, the skills the exam measures with their weights, and links to the official pages.
 - **Certifications:** a certification's dates update automatically once its `expires` date has passed, showing the period it was valid with no label. Add `"retired": true` to show "Retired by Microsoft" when the issuer withdrew it.
 - **Print or save as PDF:** the printer icon gives a compact, light version without the interactive parts.
@@ -35,7 +35,7 @@ All content is in [`data/resume.json`](data/resume.json). You shouldn't need to 
 | `phases` | Career phases and their timeline colours |
 | `skills` | The list behind the skill filter and the toolkit. `group` sets the toolkit heading |
 | `continents` | The top level of the place list: a name and the ISO codes of its `countries`. A country used by a place must be in one |
-| `places` | The cities marked on the globe. The list beside it only shows their continent, country and state |
+| `places` | The cities marked on the globe. The list beside it only shows their continent and country |
 | `experience` | Companies, each with `roles`. `place` is the id of the company's entry in `places` |
 | `work` | Featured projects, training and community. Use `date` or a free-text `period`, and `url` or a `links` list. An optional `places` list puts an event on the globe |
 | `education`, `languages` | Shown at the top of the page. A language's `flag` matches a file in `assets/flags/` |
@@ -66,15 +66,14 @@ All content is in [`data/resume.json`](data/resume.json). You shouldn't need to 
 **Places** look like this:
 
 ```json
-{ "id": "tres-pontas", "name": "Três Pontas", "country": "BR", "region": { "code": "BR-MG", "name": "Minas Gerais" }, "lat": -21.37, "lon": -45.51 }
+{ "id": "tres-pontas", "name": "Três Pontas", "country": "BR", "lat": -21.37, "lon": -45.51 }
 ```
 
 - `country` is the two-letter ISO code. Its name is translated by the browser, so it isn't in the file.
-- `region` is optional and highlights a state. Its `code` needs an outline in [`data/world.json`](data/world.json), which only has Minas Gerais (`BR-MG`), São Paulo (`BR-SP`) and New York (`US-NY`).
 - A place with a role is drawn as a filled dot, and a place that only has events as a ring.
 - A company's `place` is where the company is, including for remote roles. Never add where you live.
 
-`data/world.json` holds the map outlines, reduced from [Natural Earth](https://www.naturalearthdata.com/) (public domain): the 1:110m countries and three states from the 1:50m states and provinces. The page loads it only when the globe is about to be seen, and without it the globe still shows the place markers.
+`data/world.json` holds the map outlines, reduced from [Natural Earth](https://www.naturalearthdata.com/) (public domain): the 1:110m countries. The page loads it only when the globe is about to be seen, and without it the globe still shows the place markers.
 
 **To add a certification badge**, put the image in [`assets/badges/`](assets/badges/) and set its `badge` path. `certificationGroups` controls the layout (`badges` or `list`), whether a group starts `collapsed`, whether it appears in `print`, whether its certifications open a drawer (`"drawer": false` turns it off), and the default `validity` text shown in the drawer.
 

@@ -266,7 +266,7 @@ h1 { font-size: clamp(2.3rem, 5vw, 3.25rem); }
 .place-list { display: grid; gap: 10px; justify-items: start; }
 .place-tree { display: grid; gap: 2px; width: 100%; }
 .place-tree--continent { gap: 10px; }
-.place-tree--country, .place-tree--region { margin: 2px 0 0 10px; padding-left: 4px; border-left: 1px solid var(--border); }
+.place-tree--country { margin: 2px 0 0 10px; padding-left: 4px; border-left: 1px solid var(--border); }
 .place-btn {
   display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
   width: 100%; padding: 4px 10px;
