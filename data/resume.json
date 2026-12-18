@@ -327,7 +327,6 @@
     {
       "name": "GitHub Foundations", "code": "GH-900", "issuer": "GitHub", "group": "fundamentals", "issued": "2026-01", "badge": "assets/badges/gh-900.svg", "skills": [],
       "about": { "en": "Validates the fundamentals of Git and GitHub: repositories, collaboration with pull requests, project management, and security and administration.", "pt": "Valida os fundamentos de Git e GitHub: repositórios, colaboração com pull requests, gestão de projetos, segurança e administração." },
-      "validity": { "en": "2 years", "pt": "2 anos" },
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/",
       "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900"
     },
