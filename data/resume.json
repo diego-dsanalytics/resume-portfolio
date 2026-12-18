@@ -386,6 +386,6 @@
     { "name": { "en": "Express Track", "pt": "Trilha Express" }, "issuer": "Xperiun", "group": "training", "issued": "2022-02", "skills": ["Microsoft Power BI"] },
     { "name": { "en": "Big Data Fundamentals 2.0", "pt": "Big Data Fundamentos 2.0" }, "issuer": "Data Science Academy", "group": "training", "issued": "2020-07", "skills": [] },
     { "name": { "en": "Introduction to Data Science 2.0", "pt": "Introdução a Ciência de Dados 2.0" }, "issuer": "Data Science Academy", "group": "training", "issued": "2020-06", "skills": [] },
-    { "name": { "en": "Big Data Analytics with R and Microsoft Azure Machine Learning", "pt": "Big Data Analytics com R e Microsoft Azure Machine Learning" }, "issuer": "Data Science Academy", "group": "training", "issued": "2020-05", "skills": ["Microsoft Azure"] }
+    { "name": { "en": "Big Data Analytics with R and Microsoft Azure ML", "pt": "Big Data Analytics com R e Microsoft Azure ML" }, "issuer": "Data Science Academy", "group": "training", "issued": "2020-05", "skills": ["Microsoft Azure"] }
   ]
 }
