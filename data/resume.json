@@ -119,7 +119,10 @@
     { "name": "Data Modeling", "label": { "en": "Data Modeling", "pt": "Modelagem de Dados" }, "group": { "en": "Practices", "pt": "Práticas" } },
     { "name": "ETL", "group": { "en": "Practices", "pt": "Práticas" } },
     { "name": "Dashboards", "group": { "en": "Practices", "pt": "Práticas" } },
-    { "name": "Mentoring", "label": { "en": "Mentoring", "pt": "Mentoria" }, "group": { "en": "Practices", "pt": "Práticas" } }
+    { "name": "Mentoring", "label": { "en": "Mentoring", "pt": "Mentoria" }, "group": { "en": "Practices", "pt": "Práticas" } },
+    { "name": "AI-Assisted Development", "label": { "en": "AI-Assisted Development", "pt": "Desenvolvimento Assistido por IA" }, "group": { "en": "Practices", "pt": "Práticas" } },
+    { "name": "Prompt Engineering", "label": { "en": "Prompt Engineering", "pt": "Engenharia de Prompts" }, "group": { "en": "Practices", "pt": "Práticas" } },
+    { "name": "Git & GitHub", "label": { "en": "Git & GitHub", "pt": "Git e GitHub" }, "group": { "en": "Practices", "pt": "Práticas" } }
   ],
 
   "experience": [
@@ -128,8 +131,8 @@
       "location": { "en": "Lisbon, Portugal", "pt": "Lisboa, Portugal" },
       "place": "lisbon",
       "roles": [
-        { "id": "bi4all-senior-consultant", "title": "Senior Analytics Consultant", "start": "2026-04", "end": null, "phase": "data", "mode": "", "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "Microsoft Fabric", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards", "Mentoring"] },
-        { "id": "bi4all-consultant", "title": "Analytics Consultant", "start": "2025-10", "end": "2026-03", "phase": "data", "mode": { "en": "Hybrid", "pt": "Híbrido" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "Microsoft Fabric", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards", "Mentoring"] }
+        { "id": "bi4all-senior-consultant", "title": "Senior Analytics Consultant", "start": "2026-04", "end": null, "phase": "data", "mode": "", "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "Microsoft Fabric", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards", "Mentoring", "AI-Assisted Development", "Prompt Engineering", "Git & GitHub"] },
+        { "id": "bi4all-consultant", "title": "Analytics Consultant", "start": "2025-10", "end": "2026-03", "phase": "data", "mode": { "en": "Hybrid", "pt": "Híbrido" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "Microsoft Fabric", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards", "Mentoring", "AI-Assisted Development", "Prompt Engineering", "Git & GitHub"] }
       ]
     },
     {
@@ -145,7 +148,7 @@
       "location": { "en": "New York, United States", "pt": "Nova York, Estados Unidos" },
       "place": "new-york",
       "roles": [
-        { "id": "quartile-analytics-engineer", "title": "Analytics Engineer", "start": "2024-09", "end": "2025-03", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "Microsoft Fabric", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards"] }
+        { "id": "quartile-analytics-engineer", "title": "Analytics Engineer", "start": "2024-09", "end": "2025-03", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "Microsoft Fabric", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards", "Git & GitHub"] }
       ]
     },
     {
@@ -153,8 +156,8 @@
       "location": { "en": "São José dos Campos, Brazil", "pt": "São José dos Campos, Brasil" },
       "place": "sao-jose-dos-campos",
       "roles": [
-        { "id": "dataside-tech-lead", "title": "Tech Lead DataViz", "start": "2023-03", "end": "2024-08", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "Microsoft Fabric", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards", "Mentoring"] },
-        { "id": "dataside-senior-analyst", "title": "Senior Power BI Analyst", "start": "2022-12", "end": "2023-02", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards"] }
+        { "id": "dataside-tech-lead", "title": "Tech Lead DataViz", "start": "2023-03", "end": "2024-08", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "Microsoft Fabric", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards", "Mentoring", "Git & GitHub"] },
+        { "id": "dataside-senior-analyst", "title": "Senior Power BI Analyst", "start": "2022-12", "end": "2023-02", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "DAX", "Power Query", "SQL", "PySpark", "Excel", "Python", "Databricks", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards", "Git & GitHub"] }
       ]
     },
     {
@@ -162,8 +165,8 @@
       "location": { "en": "Belo Horizonte, Brazil", "pt": "Belo Horizonte, Brasil" },
       "place": "belo-horizonte",
       "roles": [
-        { "id": "enotas-tech-lead", "title": "Tech Lead Data Analysis", "start": "2021-10", "end": "2022-11", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "DAX", "Power Query", "SQL", "Excel", "Python", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards"] },
-        { "id": "enotas-analyst", "title": { "en": "Data Analyst", "pt": "Analista de Dados Pleno" }, "start": "2021-07", "end": "2021-09", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "DAX", "Power Query", "SQL", "Excel", "Python", "Figma", "Data Modeling", "ETL", "Dashboards"] },
+        { "id": "enotas-tech-lead", "title": "Tech Lead Data Analysis", "start": "2021-10", "end": "2022-11", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "DAX", "Power Query", "SQL", "Excel", "Python", "Microsoft Azure", "Figma", "Data Modeling", "ETL", "Dashboards", "Git & GitHub"] },
+        { "id": "enotas-analyst", "title": { "en": "Data Analyst", "pt": "Analista de Dados Pleno" }, "start": "2021-07", "end": "2021-09", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "DAX", "Power Query", "SQL", "Excel", "Python", "Figma", "Data Modeling", "ETL", "Dashboards", "Git & GitHub"] },
         { "id": "enotas-junior-analyst", "title": { "en": "Junior Data Analyst", "pt": "Analista de Dados Júnior" }, "start": "2021-03", "end": "2021-06", "phase": "data", "mode": { "en": "Remote", "pt": "Remoto" }, "summary": "", "highlights": [], "skills": ["Microsoft Power BI", "DAX", "Power Query", "SQL", "Excel", "Python", "Figma", "Data Modeling", "ETL", "Dashboards"] }
       ]
     },
@@ -257,7 +260,7 @@
     },
 
     {
-      "name": "GitHub Copilot", "code": "GH-300", "issuer": "GitHub", "group": "associate", "issued": "2026-11", "expires": "2028-11", "badge": "assets/badges/gh-300.svg", "skills": [],
+      "name": "GitHub Copilot", "code": "GH-300", "issuer": "GitHub", "group": "associate", "issued": "2026-11", "expires": "2028-11", "badge": "assets/badges/gh-300.svg", "skills": ["AI-Assisted Development", "Prompt Engineering"],
       "about": { "en": "Validates using GitHub Copilot to improve software development productivity, quality and security: responsible AI use, prompt engineering, Copilot features across plans, and privacy safeguards.", "pt": "Valida o uso do GitHub Copilot para melhorar a produtividade, a qualidade e a segurança no desenvolvimento de software: uso responsável de IA, engenharia de prompts, recursos do Copilot nos diferentes planos e salvaguardas de privacidade." },
       "domains": [
         { "name": { "en": "Use GitHub Copilot responsibly", "pt": "Usar o GitHub Copilot de forma responsável" }, "weight": "15–20%" },
@@ -325,7 +328,7 @@
     },
 
     {
-      "name": "GitHub Foundations", "code": "GH-900", "issuer": "GitHub", "group": "fundamentals", "issued": "2026-01", "badge": "assets/badges/gh-900.svg", "skills": [],
+      "name": "GitHub Foundations", "code": "GH-900", "issuer": "GitHub", "group": "fundamentals", "issued": "2026-01", "badge": "assets/badges/gh-900.svg", "skills": ["Git & GitHub"],
       "about": { "en": "Validates the fundamentals of Git and GitHub: repositories, collaboration with pull requests, project management, and security and administration.", "pt": "Valida os fundamentos de Git e GitHub: repositórios, colaboração com pull requests, gestão de projetos, segurança e administração." },
       "url": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/",
       "studyGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-900"
